@@ -1,0 +1,13 @@
+/.env
+/.env.*
+!/.env.example
+/.venv/
+/.pytest_cache/
+/artifacts/
+/app/cli/artifacts/
+/*.egg-info/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.pdf
+__pycache__/
